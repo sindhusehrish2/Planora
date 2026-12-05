@@ -14,7 +14,7 @@ Planora is an interactive event-planning application designed to simplify the pr
 
 ## Live Application
 
-[Launch Planora](https://sindhusehrish2.github.io/Planora/)
+file:///Users/sehrishsindhu/Downloads/Planora-Week10-index%20(1).html 
 
 ## Application Features
 
